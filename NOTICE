@@ -1,0 +1,8 @@
+tilings-space
+Copyright 2026 Gor Arakelyan
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The spectre's outline and its metatile substitution rules in src/tilinglab/patch.py are adapted from
+spectre.js by Craig S. Kaplan (https://cs.uwaterloo.ca/~csk/spectre/), used under the BSD 3-Clause
+license (see licenses/spectre-js.txt).
