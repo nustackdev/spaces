@@ -12,7 +12,7 @@ license-files = ["LICENSE", "NOTICE", "licenses/*"]
 authors = [{ name = "Gor Arakelyan" }]
 keywords = ["tilings", "aperiodic", "substitution", "quasicrystals", "nuspace"]
 classifiers = ["Intended Audience :: Science/Research", "Topic :: Scientific/Engineering :: Mathematics"]
-requires-python = ">=3.12"
+requires-python = ">=3.10"
 dependencies = [
     "nuspace>=0.9.2,<0.10",
     "nuverse>=0.4.0,<0.5",

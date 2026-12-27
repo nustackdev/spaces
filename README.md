@@ -7,6 +7,8 @@ them, find every rule that fits, and keep your experiments next to your open que
 
 ## Start
 
+Needs Python 3.10 or newer.
+
     pip install git+https://github.com/nustackdev/tilings-space
     tilings-space my-tilings        # makes the space and builds the pages in it
     nuspace run my-tilings
