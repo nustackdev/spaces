@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "movie-library"
+version = "0.1.0"
+description = "A nuspace for the films you watch: every film and person is its own live page, with a timeline and an atlas."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["films", "movies", "library", "nuspace"]
+requires-python = ">=3.10"
+dependencies = ["nuspace>=0.10"]
+
+[project.entry-points."nucell.specs"]
+movie_library = "movie_library:SPECS"
+
+[project.entry-points."nucell.recipes"]
+movie_library = "movie_library:RECIPES"
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/movie-library"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/movie_library"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "docs", "LICENSE", "README.md"]
