@@ -1,10 +1,4 @@
-__pycache__/
-.pytest_cache/
-.venv/
-dist/
-build/
-*.egg-info/
 .DS_Store
-# Spaces hold what a person keeps. They do not belong in the repository.
+.venv/
+__pycache__/
 .nuspace/
-/space/
