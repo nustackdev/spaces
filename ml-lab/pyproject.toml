@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ml-lab"
+version = "0.1.0"
+description = "A nuspace for training models: train a small CNN on MNIST live, steer it while it trains, compare every run."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["machine-learning", "mnist", "pytorch", "experiment-tracking", "nuspace"]
+requires-python = ">=3.10"
+dependencies = [
+    "nuspace>=0.10",
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "numpy>=1.26",
+    "pillow>=10",
+]
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/ml-lab"
+
+[project.entry-points."nucell.specs"]
+ml_lab = "ml_lab:SPECS"
+
+[project.entry-points."nucell.recipes"]
+ml_lab = "ml_lab:RECIPES"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ml_lab"]
