@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tiling-lab"
+version = "0.1.0"
+description = "A nuspace for the mathematics of tilings: define tiles and rules, grow patches, measure them, find every rule that fits."
+readme = "README.md"
+license = "Apache-2.0 AND BSD-3-Clause"
+license-files = ["LICENSE", "NOTICE", "licenses/*"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["tilings", "aperiodic", "substitution", "quasicrystals", "nuspace"]
+classifiers = ["Intended Audience :: Science/Research", "Topic :: Scientific/Engineering :: Mathematics"]
+requires-python = ">=3.10"
+dependencies = [
+    "nuspace>=0.10",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "shapely>=2.1",
+    "sympy>=1.13",
+    "python-sat>=1.8.dev17",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.entry-points."nucell.specs"]
+tiling_lab = "tiling_lab:SPECS"
+
+[project.entry-points."nucell.recipes"]
+tiling_lab = "tiling_lab:RECIPES"
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/tiling-lab"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tiling_lab"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "docs", "licenses", "LICENSE", "NOTICE", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
