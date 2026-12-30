@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "meme-market"
+version = "0.1.0"
+description = "A nuspace for the meme coin market on Solana: launches, trades and a page for every coin, live from the chain."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["solana", "meme coins", "market", "nuspace"]
+requires-python = ">=3.10"
+dependencies = ["nuspace>=0.10", "nustd[http]>=0.10.1"]
+
+[project.entry-points."nucell.specs"]
+meme_market = "meme_market:SPECS"
+
+[project.entry-points."nucell.recipes"]
+meme_market = "meme_market:RECIPES"
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/meme-market"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/meme_market"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "docs", "LICENSE", "README.md"]
