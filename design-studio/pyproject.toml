@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "design-studio"
+version = "0.1.0"
+description = "A design system as a nuspace: tokens, the mark, components, mocks and checks, all drawn live from one set of tokens."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["design-system", "design-tokens", "contrast", "nuspace"]
+requires-python = ">=3.10"
+dependencies = ["nuspace>=0.10", "numpy>=1.24", "pillow>=10"]
+
+[project.entry-points."nucell.specs"]
+design_studio = "design_studio:SPECS"
+
+[project.entry-points."nucell.recipes"]
+design_studio = "design_studio:RECIPES"
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/design-studio"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/design_studio"]
