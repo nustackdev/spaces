@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nuspace-showcase"
+version = "0.1.0"
+description = "Small showcases of what can be built on nuspace: a chat, a kanban, slides, live charts, whole pages. Each to open, read and copy from."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gor Arakelyan" }]
+keywords = ["nuspace", "nustack", "examples", "showcase"]
+requires-python = ">=3.10"
+dependencies = ["nuspace>=0.10"]
+
+[project.urls]
+Source = "https://github.com/nustackdev/spaces/tree/main/nuspace-showcase"
+
+[project.entry-points."nucell.specs"]
+showcase = "showcase:SPECS"
+
+[project.entry-points."nucell.recipes"]
+showcase = "showcase:RECIPES"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/showcase"]
